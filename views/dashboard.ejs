@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Dashboard</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #43cea2, #185a9d);
+      margin: 0;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1rem 2rem;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      backdrop-filter: blur(10px);
+    }
+
+    .dashboard-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 3rem;
+    }
+
+    .welcome-box {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .welcome-box h2 {
+      color: #fff;
+    }
+
+    .logout-btn {
+      margin-top: 1.5rem;
+      background: #ff4b2b;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .logout-btn:hover {
+      background: #ff1e00;
+    }
+  </style>
+</head>
+<body>
+  <header>Welcome to Your Page</header>
+
+  <div class="dashboard-container">
+    <div class="welcome-box">
+      <h2>Hello,  </h2>
+      <p>WELCOME TO THIS PAGE, CLICK BELOW TO LOGIN</p>
+      <form action="/logout" method="POST">
+        <button class="logout-btn"> <a href="/signin">Login</a></button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
